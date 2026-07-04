@@ -20,6 +20,8 @@
 - Entity Framework Core
 - SQL Server, PostgreSQL, MySQL
 - RESTful APIs, JWT Authentication
+- C#
+- PHP
 
 ### Frontend
 - Razor Pages
@@ -35,6 +37,7 @@
 - Docker (basic)
 - Windows Services / Worker Services
 - Postman
+- MicroServices
 
 ---
 
@@ -46,13 +49,6 @@
 
 - 📦 **Inventory & Asset Tracking System**  
   ASP.NET Core Web API + React Native + JWT + QR scanning
-
----
-
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Esra-Baklaci&show_icons=true&theme=default)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Esra-Baklacı&layout=compact)
 
 ---
 
