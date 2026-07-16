@@ -54,7 +54,7 @@
 
 ## 📫 Contact
 
-- 💼 LinkedIn:(https://www.linkedin.com/public-profile/settings/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_self_edit_contact_info%3B9ptgCEmIR%2BKd7psoL7gwiA%3D%3D)
+- 💼 LinkedIn:(www.linkedin.com/in/esra-baklacı-057458215)
 - ✉️ Email: *(isteğe bağlı)*
 
 ---
